@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/react-day-10/static/css/main.50eadb00.css",
+    "main.js": "/react-day-10/static/js/main.a8410943.js",
+    "static/js/365.fa494ba8.chunk.js": "/react-day-10/static/js/365.fa494ba8.chunk.js",
+    "index.html": "/react-day-10/index.html",
+    "main.50eadb00.css.map": "/react-day-10/static/css/main.50eadb00.css.map",
+    "main.a8410943.js.map": "/react-day-10/static/js/main.a8410943.js.map",
+    "365.fa494ba8.chunk.js.map": "/react-day-10/static/js/365.fa494ba8.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.50eadb00.css",
+    "static/js/main.a8410943.js"
+  ]
+}

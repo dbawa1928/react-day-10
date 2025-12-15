@@ -1,0 +1,2 @@
+"use strict";(self.webpackChunkmy_react_app=self.webpackChunkmy_react_app||[]).push([[365],{365:(e,a,n)=>{n.r(a),n.d(a,{default:()=>c});n(43);var s=n(579);const c=function(){return(0,s.jsxs)("div",{className:"lazy-box",children:[(0,s.jsx)("h3",{children:"Heavy Component Loaded Lazily \ud83d\ude80"}),(0,s.jsx)("p",{children:"This component was loaded only when needed."})]})}}}]);
+//# sourceMappingURL=365.fa494ba8.chunk.js.map
